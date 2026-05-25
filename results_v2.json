@@ -1,0 +1,80 @@
+{
+  "aggregate": {
+    "contextual_precision": 0.9416666666666667,
+    "contextual_recall": 0.6333333333333333,
+    "faithfulness": 0.9741176470588236,
+    "answer_relevancy": 0.8732167832167832
+  },
+  "per_query": [
+    {
+      "answer_relevancy": 1.0,
+      "faithfulness": 1.0,
+      "contextual_precision": 1.0,
+      "contextual_recall": 1.0,
+      "user_input": "How should we handle XSS (cross-site scripting) vulnerabilities?"
+    },
+    {
+      "answer_relevancy": 1.0,
+      "faithfulness": 1.0,
+      "contextual_precision": 1.0,
+      "contextual_recall": 0.6666666666666666,
+      "user_input": "What are the mitigation steps for SQL injection vulnerabilities?"
+    },
+    {
+      "answer_relevancy": 1.0,
+      "faithfulness": 1.0,
+      "contextual_precision": 1.0,
+      "contextual_recall": 1.0,
+      "user_input": "How do we detect and respond to privilege escalation attacks?"
+    },
+    {
+      "answer_relevancy": 1.0,
+      "faithfulness": 0.9411764705882353,
+      "contextual_precision": 1.0,
+      "contextual_recall": 0.6666666666666666,
+      "user_input": "What patches address remote code execution CVEs in web servers?"
+    },
+    {
+      "answer_relevancy": 0.9230769230769231,
+      "faithfulness": 1.0,
+      "contextual_precision": 1.0,
+      "contextual_recall": 0.3333333333333333,
+      "user_input": "How should we handle buffer overflow vulnerabilities in enterprise software?"
+    },
+    {
+      "answer_relevancy": 0.4,
+      "faithfulness": 1.0,
+      "contextual_precision": 0.8333333333333333,
+      "contextual_recall": 0.6666666666666666,
+      "user_input": "What are the best practices for mitigating CSRF vulnerabilities?"
+    },
+    {
+      "answer_relevancy": 0.9090909090909091,
+      "faithfulness": 0.8,
+      "contextual_precision": 1.0,
+      "contextual_recall": 0.6666666666666666,
+      "user_input": "How do we respond to a zero-day exploit targeting our applications?"
+    },
+    {
+      "answer_relevancy": 1.0,
+      "faithfulness": 1.0,
+      "contextual_precision": 0.5833333333333333,
+      "contextual_recall": 0.3333333333333333,
+      "user_input": "What are the remediation steps for authentication bypass vulnerabilities?"
+    },
+    {
+      "answer_relevancy": 0.75,
+      "faithfulness": 1.0,
+      "contextual_precision": 1.0,
+      "contextual_recall": 0.6666666666666666,
+      "user_input": "How should we handle man-in-the-middle attack vulnerabilities?"
+    },
+    {
+      "answer_relevancy": 0.75,
+      "faithfulness": 1.0,
+      "contextual_precision": 1.0,
+      "contextual_recall": 0.3333333333333333,
+      "user_input": "What configurations reduce exposure to denial-of-service CVEs?"
+    }
+  ]
+}

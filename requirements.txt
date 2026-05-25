@@ -1,0 +1,28 @@
+# CVE RAG System – Python dependencies
+# Install with: pip install -r requirements.txt
+
+# ── Core ML / embedding stack ─────────────────────────────────────────────────
+sentence-transformers>=2.7.0       # SentenceTransformer embedding model
+faiss-cpu>=1.8.0                   # FAISS vector index (CPU build)
+torch>=2.2.0                       # Required backend for sentence-transformers
+
+# ── Data loading ──────────────────────────────────────────────────────────────
+datasets>=2.19.0                   # HuggingFace datasets library
+huggingface-hub>=0.22.0
+
+# ── LLM integration ───────────────────────────────────────────────────────────
+requests>=2.31.0                   # HTTP client for Ollama REST API
+ollama>=0.6.0
+
+# ── Ragas Evaluate ────────────────────────────────────────────────────────────
+openai
+ragas>=0.4.0
+deepeval>=4.0
+
+# ── Utilities ────────────────────────────────────────────────────────────────
+numpy>=1.26.0
+tqdm>=4.66.0
+python-dotenv
+
+# ── CLI ──────────────────────────────────────────────────────────────────────
+click>=8.1.0
